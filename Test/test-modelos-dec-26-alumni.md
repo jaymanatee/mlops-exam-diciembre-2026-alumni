@@ -25,7 +25,7 @@
 * C. Resolver los conflictos en archivos de configuración como `params.yaml` revisando manualmente las diferencias antes de confirmar el merge.
 * D. Modificar el historial de commits de la rama `main` con `git rebase` después de que varios ingenieros hayan descargado los últimos cambios.
 
-**Respuesta: b, c** 
+**Respuesta: b,c** 
 
 **3. Durante el versionado de datos con DVC, ¿cuál es la diferencia funcional entre los comandos `dvc pull` y `dvc checkout`?**
 * A. `dvc pull` descarga los datos desde el remoto al caché local y actualiza el workspace; `dvc checkout` solo actualiza el workspace desde el caché local.
@@ -41,7 +41,7 @@
 * C. Implementar autenticación mutua TLS (mTLS) entre microservicios para verificar criptográficamente la identidad de quien realiza las peticiones.
 * D. Incrementar el tiempo de retención de los logs del clúster en disco sin cifrar para almacenar un histórico más amplio de las consultas realizadas.
 
-**Respuesta: b, c** 
+**Respuesta: b,c** 
 
 **5. En un pipeline de CI/CD que integra Trivy para asegurar contenedores de MLOps, ¿qué capacidades de análisis ofrece esta herramienta?**
 * A. Detectar vulnerabilidades conocidas (CVEs) tanto en paquetes del sistema operativo de la imagen Docker como en dependencias de Python.
@@ -49,7 +49,7 @@
 * C. Identificar configuraciones inseguras (misconfigurations) en manifiestos de Kubernetes, archivos Dockerfile o plantillas de infraestructura.
 * D. Evaluar métricas de equidad (fairness) y sesgos demográficos en los conjuntos de datos de entrenamiento antes de subirlos al registro.
 
-**Respuesta: a, c** 
+**Respuesta: a,c** 
 
 **6. En un flujo de MLOps con GitHub Actions, ¿qué riesgos o limitaciones existen al gestionar credenciales y ejecutar entrenamientos pesados?**
 * A. Las variables definidas en `vars` se muestran en texto plano en los logs de ejecución, por lo que nunca deben almacenar tokens o contraseñas.
@@ -57,7 +57,7 @@
 * C. Los runners estándar alojados por GitHub permiten virtualizar GPUs NVIDIA dedicadas directamente en memoria RAM sin ningún coste adicional.
 * D. GitHub Actions prohíbe completamente la conexión de runners auto-alojados (Self-hosted Runners) que dispongan de hardware acelerado por GPU.
 
-**Respuesta: a, b** 
+**Respuesta: a,b** 
 
 **7. Para reducir la superficie de ataque en imágenes Docker destinadas a inferencia de modelos, ¿cuáles de las siguientes son buenas prácticas de seguridad?**
 * A. Utilizar compilaciones multi-etapa (multi-stage builds) para no incluir herramientas de compilación ni librerías innecesarias en la imagen final.
@@ -65,7 +65,7 @@
 * C. Emplear imágenes base oficiales, verificadas y minimalistas (como variantes `slim` o `distroless`) fijando la versión exacta mediante digest.
 * D. Descargar los pesos del modelo y los scripts de inferencia desde repositorios públicos sin verificar en cada arranque del contenedor en producción.
 
-**Respuesta: a, c** 
+**Respuesta: a,c** 
 
 **8. Al desplegar una arquitectura local de MLOps con Docker Compose, ¿qué configuraciones permiten una comunicación y persistencia adecuadas entre servicios?**
 * A. Definir un volumen de tipo bind-mount o volumen nombrado en el YAML para persistir los artefactos de modelos y bases de datos fuera del contenedor.
@@ -73,7 +73,7 @@
 * C. Utilizar siempre la dirección IP privada fija del equipo anfitrión dentro del código Python para conectar el entrenador con el servidor MLflow.
 * D. Configurar la directiva `EXPOSE 8080` en el Dockerfile para que Docker Compose sincronice automáticamente todos los archivos generados con el host.
 
-**Respuesta: a, b** 
+**Respuesta: a,b** 
 
 **9. Necesitas depurar un contenedor de entrenamiento que acaba de finalizar con un error inesperado usando Docker Compose. ¿Qué comandos son útiles para inspeccionar su estado y salida?**
 * A. `docker compose logs -f <servicio>` para seguir los registros de salida del servicio y detectar la traza exacta de la excepción.
@@ -81,7 +81,7 @@
 * C. `docker compose ps` para comprobar rápidamente el estado de los servicios y verificar si el contenedor salió con un código de error.
 * D. `docker compose restart --trace` para reanudar el contenedor fallido imprimiendo automáticamente las últimas líneas de salida estándar.
 
-**Respuesta: a, b, c** 
+**Respuesta: a,b,c** 
 
 
 
@@ -91,7 +91,7 @@
 * C. El componente `ConfigMap` de Kubernetes es el encargado de convertir los JSON recibidos en tensores optimizados antes de pasarlos a la GPU.
 * D. El demonio `kube-proxy` analiza la distribución estadística de las predicciones para enrutar tráfico automáticamente hacia el mejor modelo.
 
-**Respuesta: a, b** 
+**Respuesta: a,b** 
 
 **11. Al monitorizar un modelo en producción con Prometheus y Grafana, ¿qué indicadores reflejan degradación de datos o del rendimiento estadístico del modelo?**
 * A. Un cambio sostenido en la distribución de las features de entrada respecto a la línea base de entrenamiento (Data Drift).
@@ -99,7 +99,7 @@
 * C. Una desviación progresiva en la distribución o entropía de las predicciones emitidas por el modelo en una ventana temporal.
 * D. Un aumento constante del uso de CPU y del tiempo de espera de I/O en disco en el nodo trabajador donde corre el servidor.
 
-**Respuesta: a, c** 
+**Respuesta: a,c** 
 
 **12. ¿Qué estrategia de despliegue en Kubernetes/KServe permite validar una nueva versión de un modelo enviándole inicialmente solo el 10% del tráfico de usuarios reales?**
 * A. Despliegue de tipo Recreate, deteniendo todos los pods antiguos antes de iniciar la nueva versión del predictor para evitar conflictos.
@@ -131,7 +131,7 @@
 * C. `Entity` almacena físicamente las tablas de hiperparámetros de entrenamiento en un bucket S3 cifrado para su uso en MLflow.
 * D. `FeatureView` actúa como el balanceador de carga de Kubernetes que redirige las peticiones HTTP hacia el servidor Redis de Feast.
 
-**Respuesta: a, b** 
+**Respuesta: a,b** 
 
 **16. ¿Qué ocurre en Feast al ejecutar el comando `feast materialize`?**
 * A. Compila el código Python de las transformaciones de features en una imagen Docker lista para desplegarse en el clúster de KServe.
