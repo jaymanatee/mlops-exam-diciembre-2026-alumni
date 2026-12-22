@@ -9,7 +9,7 @@ COPY src/requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Copiar el script de la aplicación web
-COPY src/app_web.py .
+COPY app_web.py .
 
 # Exponer el puerto en el que se ejecutará la aplicación de Streamlit
 EXPOSE 8501
